@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Заказ - FoodGo</title><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="order">
+<main class="page-shell">
+  <section id="checkout-view">
+    <p class="eyebrow">Последний шаг</p><h1 class="page-title">Оформление заказа</h1>
+    <div class="checkout-layout"><section>
+      <div class="form-card"><h3>Адрес доставки</h3><div class="address-options" id="address-options"></div></div>
+      <div class="form-card"><h3>Способ оплаты</h3><div class="address-options"><label class="option-row selected"><input type="radio" name="payment" value="Банковская карта" checked> Банковская карта</label><label class="option-row"><input type="radio" name="payment" value="Наличными"> Наличными</label></div></div>
+      <div class="form-card"><h3>Время доставки</h3><select class="text-input" id="delivery-time"><option>Как можно скорее</option><option>Через 30 минут</option><option>Через 1 час</option></select></div>
+    </section><aside><div id="checkout-summary"></div><button class="button button-primary" id="place-order" type="button" style="width:100%;margin-top:12px">Заказать</button></aside></div>
+  </section>
+  <section id="order-view">
+    <div id="order-content">
+      <p class="eyebrow">Отслеживание</p><h1 class="page-title" id="order-number"></h1>
+      <p id="order-address" style="color:var(--muted)"></p><p style="font-weight:800">Ожидаемое время: 25–35 минут</p>
+      <div class="order-layout">
+        <div class="timeline" id="timeline"></div>
+        <section class="delivery-map" id="delivery-map" aria-label="Карта доставки">
+          <div id="live-map"></div>
+          <div class="map-status"><strong id="courier-status">Курьер в пути</strong><span id="courier-time">25–35 мин</span></div>
+        </section>
+        <aside class="summary"><h3>Состав заказа</h3><div id="order-items"></div><div class="summary-line summary-total"><span>Итого</span><strong id="order-total"></strong></div></aside>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/script.js"></script>
+</body></html>

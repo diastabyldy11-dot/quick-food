@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodGo - доставка еды</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <header class="topbar">
+    <a class="brand" href="index.html">FoodGo</a>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a class="active" href="index.html">Главная</a>
+      <div class="nav-dropdown" id="food-dropdown">
+        <button class="nav-dropdown-button" id="food-menu-button" type="button" aria-expanded="false">
+          Еда <span aria-hidden="true">⌄</span>
+        </button>
+        <div class="nav-dropdown-menu food-dropdown-menu" id="food-menu" hidden></div>
+      </div>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-button" id="restaurants-menu-button" type="button" aria-expanded="false">
+          Рестораны <span aria-hidden="true">⌄</span>
+        </button>
+        <div class="nav-dropdown-menu" id="restaurants-menu" hidden></div>
+      </div>
+      <a href="order.html">Заказы</a>
+    </nav>
+    <div class="top-actions">
+      <a href="cart.html" class="icon-button" aria-label="Корзина">🛒 <span class="cart-count">0</span></a>
+      <a href="profile.html" class="icon-button" aria-label="Профиль">👤</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Быстро и вкусно</p>
+        <h1>Доставка любимой еды прямо к вам</h1>
+        <div class="search-row">
+          <label class="search-box">
+            <span>⌕</span>
+            <input id="food-search" type="search" placeholder="Поиск блюд и ресторанов">
+          </label>
+          <button class="button button-primary" id="search-button">Найти</button>
+        </div>
+        <button class="address-pill" id="change-address" type="button">📍 <span id="current-address">Астана, ул. Кабанбай батыра 10</span></button>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-heading">
+        <div><h2>Категории кухни</h2></div>
+      </div>
+      <div class="category-grid" id="category-grid"></div>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>

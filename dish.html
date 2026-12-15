@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Блюдо - FoodGo</title><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="dish">
+<main class="page-shell">
+  <a href="menu.html" class="text-button">← Назад к меню</a>
+  <div class="dish-layout" style="margin-top:18px">
+    <img id="dish-image" class="dish-main-image" alt="">
+    <section class="dish-details">
+      <p class="eyebrow">Блюдо ресторана</p><h1 id="dish-name"></h1><p id="dish-description" class="dish-description"></p>
+      <div class="price"><span id="dish-base-price"></span></div>
+      <div class="quantity-control" style="margin-top:18px"><button id="quantity-minus" type="button" aria-label="Уменьшить">−</button><span id="quantity-value">1</span><button id="quantity-plus" type="button" aria-label="Увеличить">+</button></div>
+      <section class="addons"><h2>Добавьте к блюду</h2><div id="addons-list"></div></section>
+      <div class="total-box"><div class="total-line"><span>Добавки:</span><strong id="addon-total">0 ₸</strong></div><div class="total-line grand"><span>Итого:</span><strong id="grand-total">0 ₸</strong></div></div>
+      <button class="button button-primary" id="add-to-cart" type="button">Добавить в корзину</button>
+    </section>
+  </div>
+</main>
+<script src="js/script.js"></script>
+</body></html>

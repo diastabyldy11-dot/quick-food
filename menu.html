@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Меню ресторана - FoodGo</title><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="menu">
+<main class="page-shell">
+  <p class="eyebrow">Меню ресторана</p><h1 class="page-title" id="restaurant-name">Ресторан</h1>
+  <div class="filter-bar"><select id="rating-filter"><option value="all">Любой рейтинг</option><option value="4.5">Рейтинг от 4.5</option><option value="4.8">Рейтинг от 4.8</option></select><select><option>Любое время доставки</option><option>До 30 минут</option></select><select><option>Любая стоимость доставки</option><option>До 500 ₸</option></select></div>
+  <section class="restaurant-info"><img id="restaurant-image" alt=""><div class="restaurant-info-body"><h2 id="restaurant-name-copy"></h2><div class="meta-row"><span id="restaurant-rating"></span><span id="restaurant-delivery"></span><span id="restaurant-time"></span><span id="restaurant-address"></span></div></div></section>
+  <div class="menu-tabs"><button class="menu-tab active" data-category="Популярное" type="button">Популярное</button><button class="menu-tab" data-category="Пицца" type="button">Пицца</button><button class="menu-tab" data-category="Суши и роллы" type="button">Суши и роллы</button><button class="menu-tab" data-category="Азиатская кухня" type="button">Азиатская</button><button class="menu-tab" data-category="Итальянская" type="button">Итальянская</button><button class="menu-tab" data-category="Мясные блюда" type="button">Мясные блюда</button><button class="menu-tab" data-category="Казахская кухня" type="button">Казахская</button><button class="menu-tab" data-category="Салаты" type="button">Салаты</button><button class="menu-tab" data-category="Домашняя еда" type="button">Домашняя еда</button><button class="menu-tab" data-category="Сэндвичи" type="button">Сэндвичи</button><button class="menu-tab" data-category="Бургеры" type="button">Бургеры</button><button class="menu-tab" data-category="Десерты" type="button">Десерты</button><button class="menu-tab" data-category="Завтраки" type="button">Завтраки</button><button class="menu-tab" data-category="Напитки" type="button">Напитки</button></div>
+  <div class="dish-grid" id="dish-grid"></div>
+</main>
+<script src="js/script.js"></script>
+</body></html>
